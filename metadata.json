@@ -1,0 +1,8 @@
+{
+  "name": "Remix HERSHE POS Terminal",
+  "description": "Full-featured Point of Sale (POS) system for HERSHE Fresh Drinks \u0026 Beverages featuring terminal checkout, expense logging, financial reports, pending order approvals, and printable receipt generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
